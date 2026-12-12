@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Savely — Compare & Save</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="brand"><span class="logo" aria-hidden="true">s</span><div><h1>savely<span>®</span></h1><p>A little smarter. A lot saved.</p></div></div><label class="country"><span class="sr-only">Shopping country</span><select id="country"><option value="in">IN · ₹</option><option value="us">US · $</option><option value="gb">UK · £</option></select></label></header>
+<main>
+  <section id="product" class="product" hidden><span class="eyebrow">YOU'RE LOOKING AT</span><h2 id="title"></h2><p>Current price <strong id="current-price"></strong></p></section>
+  <section id="loading" aria-label="Finding prices" aria-busy="true"><div class="skeleton sk-title"></div><div class="skeleton sk-sub"></div><div class="skeleton sk-card"></div><div class="skeleton sk-card"></div><p class="loading-label">Finding your next little win…</p></section>
+  <section id="state" class="state" role="status" hidden><span class="state-icon" aria-hidden="true">↗</span><h2 id="state-title"></h2><p id="state-body"></p><button id="retry" class="primary" hidden>Try again</button></section>
+  <section id="results" hidden><div id="best" class="best" hidden><span class="eyebrow">✦ BEST DEAL</span><h2 id="saving"></h2><p id="best-detail"></p></div><p id="currency-note" class="note" hidden></p><div class="list-heading"><h3>Across the stores</h3><span id="count"></span></div><div id="deals" class="deals"></div></section>
+</main>
+<footer>Good finds. Better prices.<span>Prices may change · Verify at checkout</span></footer>
+<script src="popup.js"></script>
+</body></html>
